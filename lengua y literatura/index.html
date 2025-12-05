@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Narrativa Ecuatoriana S. XIX - Un Libro Digital para Exposición</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="tapaLibro">
+        <h1>Pulsa para Abrir el Libro 📖</h1>
+    </div>
+
+    <div class="solapa-lateral solapa-izquierda">
+        <div class="solapa-contenido">
+            <h4>Juan Montalvo: El Polemista</h4>
+            <p>Conocido por su prosa polémica y crítica liberal. Sus obras, como Las Catilinarias, atacaban directamente la tiranía y la corrupción en el gobierno de García Moreno y Veintemilla.</p>
+            <p>Fue un gran influyente en el pensamiento político ecuatoriano de finales del S. XIX.</p>
+            <p class="nota-obras">¡Mira sus obras en la página 7!</p>
+        </div>
+        <div class="solapa-boton">Montalvo</div>
+    </div>
+
+    <div class="solapa-lateral solapa-derecha">
+        <div class="solapa-contenido">
+            <h4>Clave del Romanticismo</h4>
+            <p>El Romanticismo no solo se enfocaba en el amor, sino en la exaltación del paisaje natural (Andes, Amazonía) como un elemento de identidad nacional. Las novelas románticas a menudo tienen finales trágicos.</p>
+            <p>El género indigenista se consolida aquí, aunque con una visión idealizada del indígena (e.g., Cumandá).</p>
+        </div>
+        <div class="solapa-boton">Romanticismo</div>
+    </div>
+    
+    <div class="banner-fijo" id="bannerFijo">
+        <p>¡Explora la historia! La literatura reflejó la fragmentación post-independencia.</p>
+        <span class="cerrar-banner" onclick="document.getElementById('bannerFijo').style.display='none';">×</span>
+    </div>
+
+    <div id="anuncioPopup" class="anuncio-popup-dinamico">
+        <span class="cerrar-popup" onclick="cerrarPopupManual()">×</span>
+        <p id="anuncioPregunta"></p>
+        <div class="respuesta-caja" id="anuncioRespuesta"></div>
+        <p class="instruccion-hover">¡Pasa el mouse sobre la caja de respuesta!</p>
+    </div>
+
+    <div id="cuerpoLibro">
+        
+        <header class="pagina portada-libro">
+            <div class="interior-pagina">
+                <h1 class="titulo-principal">NARRATIVA ECUATORIANA</h1>
+                <h2 class="subtitulo-principal">Siglo XIX: La Forja de la Identidad Nacional</h2>
+                <hr>
+                <p class="autor-info">La literatura como espejo de la inestabilidad política y la lucha social.</p>
+                <p class="autor-info">Integrantes: Brithany Quiroz, Sarely Vélez, David Vergara</p>
+            </div>
+        </header>
+
+        <div class="pagina izquierda">
+            <div class="interior-pagina">
+                <h3 class="capitulo-titulo" id="contexto"> Contexto Histórico y Social</h3>
+                
+                <p>La narrativa ecuatoriana del siglo XIX se enmarca en un contexto de luchas de independencia y construcción de identidad nacional, influenciada por el Romanticismo y el Modernismo.</p>
+                
+                <h4>La Fragmentación Post-Independencia</h4>
+                <p>Socialmente, el país vivía la inestabilidad política y la persistencia de estructuras coloniales como la desigualdad social, la esclavitud y la servidumbre. La literatura reflejó esta realidad al abordar temáticas como la identidad, la justicia social y la crítica a las élites.</p>
+
+                <p><b>La sociedad seguía dividida:</b> Los criollos y españoles dominaban la economía y la política, mientras que la mayoría, compuesta por indígenas y mestizos, vivía en condiciones de desventaja social y falta de derechos.</p>
+                
+                <p>El Romanticismo y el Modernismo aportaron elementos de introspección, mientras la literatura jugaba un papel crucial en la búsqueda y definición de una identidad nacional, tomando elementos como la naturaleza y la historia.</p>
+
+                <p class="numero-pagina">Página 1</p>
+            </div>
+        </div>
+
+        <main class="pagina derecha">
+            <div class="interior-pagina">
+                <h3 class="capitulo-titulo" id="caracteristicas"> Características Clave de la Narrativa</h3>
+                
+                <h4>1. Influencia del Romanticismo (1ra mitad del XIX)</h4>
+                <ul class="lista-caracteristicas">
+                    <li>Exaltación de la libertad y la identidad nacional.</li>
+                    <li>Valoración del paisaje ecuatoriano como símbolo de identidad.</li>
+                    <li>Uso de emociones intensas y defensa del idealismo.</li>
+                </ul>
+
+                <figure class="imagen-interactiva" 
+                        data-info="El Romanticismo influyó en la literatura, exaltando el amor, la naturaleza y la libertad. El paisaje, como el Chimborazo, se usó como símbolo de la identidad."
+                        data-titulo="Influencia Romántica">
+                    <img src="img_romanticismo.jpg" alt="Ilustración de un paisaje natural ecuatoriano (Chimborazo) en estilo romántico.">
+                    <figcaption>Pulsa: El Paisaje como Símbolo</figcaption>
+                </figure>
+
+                <h4>2. Aparición del Realismo y el Costumbrismo (2da mitad del XIX)</h4>
+                <ul class="lista-caracteristicas">
+                    <li>Descripciones detalladas de la vida cotidiana, especialmente rural.</li>
+                    <li>Crítica social: injusticias, pobreza, abuso en las haciendas, desigualdad.</li>
+                    <li>Interés en mostrar cómo vivían indígenas, campesinos y clases populares.</li>
+                </ul>
+                
+                <p class="numero-pagina">Página 2</p>
+            </div>
+        </main>
+
+        <div class="pagina izquierda">
+            <div class="interior-pagina">
+                <h3 class="capitulo-titulo">Características (Continuación)</h3>
+                
+                <h4>3. Construcción de Identidad Nacional</h4>
+                <p>Temas centrados en la cultura local, tradiciones y conflictos del país. Representación del Ecuador como una nación diversa y compleja.</p>
+                
+                <h4>4. Auge de la Literatura Moral y Religiosa</h4>
+                <p>Fuerte influencia de la Iglesia, con narraciones que enseñan valores y comportamientos adecuados según la moral de la época.</p>
+
+                <h4>5. Presencia de Personajes Arquetípicos</h4>
+                <p>Personajes recurrentes como el hacendado, el cura, el militar, la mujer idealizada. Representaciones de indígenas vistas desde la mirada de los autores.</p>
+                
+                <h4>6. Intención Educativa y Política</h4>
+                <p>La literatura servía para formar ciudadanos y fortalecer la república, y para denunciar problemas sociales o apoyar ideales políticos.</p>
+
+                <p class="numero-pagina">Página 3</p>
+            </div>
+        </div>
+        
+        <div class="pagina derecha">
+            <div class="interior-pagina">
+                <h3 class="capitulo-titulo" id="autores"> Principales Representantes</h3>
+                
+                <div class="caja-autor">
+                    <p class="nombre-autor">Juan León Mera (1832–1894)</p>
+                    <p class="obra-autor">Máximo exponente del Romanticismo.</p>
+                    <p class="info-adicional">Consolidó la novela romántica y costumbrista. Obra cumbre: Cumandá.</p>
+                    <figure class="imagen-interactiva" 
+                            data-info="Mera fue un pilar del Romanticismo. Su obra clave es Cumandá, que combina el paisaje amazónico con un trágico amor intercultural. Fragmento: 'Cumandá apareció entre los árboles como un rayo de luz que atravesaba la espesura de la selva.'"
+                            data-titulo="Juan León Mera: Cumandá (1879)">
+                        <img src="img_mera.jpg" alt="Retrato de Juan León Mera">
+                        <figcaption>Pulsa para ver fragmento popular de Cumandá</figcaption>
+                    </figure>
+                </div>
+
+                <hr>
+                
+                <div class="caja-autor">
+                    <p class="nombre-autor">Juan Montalvo (1832–1889)</p>
+                    <p class="obra-autor">Ensayista, polemista y narrador liberal.</p>
+                    <p class="info-adicional">Su estilo se caracteriza por la sátira y la crítica política. Obra narrativa: Capítulos que se le olvidaron a Cervantes.</p>
+                    <figure class="imagen-interactiva" 
+                            data-info="Montalvo fue un liberal radical. Su novela de sátira Capítulos que se le olvidaron a Cervantes es clave. Fragmento: 'Y don Quijote, sin miedo alguno, avanzó diciendo que la justicia debía imponerse aunque el mundo se derrumbara.'"
+                            data-titulo="Juan Montalvo: Capítulos... (1895)">
+                        <img src="img_montalvo.jpg" alt="Retrato de Juan Montalvo">
+                        <figcaption>Pulsa para ver fragmento popular de Montalvo</figcaption>
+                    </figure>
+                </div>
+                <p class="numero-pagina">Página 4</p>
+            </div>
+        </div>
+        </main>
+
+        <div class="pagina izquierda">
+            <div class="interior-pagina">
+                <h3 class="capitulo-titulo"> Otros Narradores Clave</h3>
+                
+                <div class="caja-autor">
+                    <p class="nombre-autor">Vicente Rocafuerte (1783–1847)</p>
+                    <p class="obra-autor">Político y escritor cívico.</p>
+                    <p class="info-adicional">Su obra, como El vasallo o ciudadano perfecto, se orientó a la educación moral y cívica.</p>
+                    <figure class="imagen-interactiva" 
+                            data-info="Rocafuerte usó su obra para formar al ciudadano republicano. Su texto El vasallo o ciudadano perfecto fue fundamental en la literatura cívica y moral de la nueva nación."
+                            data-titulo="Vicente Rocafuerte: Escritor Cívico">
+                        <img src="img_rocafuerte.jpg" alt="Retrato de Vicente Rocafuerte">
+                        <figcaption>Pulsa: Su Enfoque Cívico</figcaption>
+                    </figure>
+                </div>
+
+                <hr>
+
+                <div class="caja-autor">
+                    <p class="nombre-autor">Pedro Fermín Cevallos (1812–1893)</p>
+                    <p class="obra-autor">Historiador y narrador.</p>
+                    <p class="info-adicional">Obra clave: Leyendas del Chimborazo, que integra historia y literatura.</p>
+                    <figure class="imagen-interactiva" 
+                            data-info="Cevallos combinó lo histórico con lo legendario. Obra: Leyendas del Chimborazo. Fragmento: 'El Chimborazo, coronado de nubes, parecía guardar los secretos antiguos de nuestra tierra.'"
+                            data-titulo="Pedro Fermín Cevallos: Leyendas del Ande">
+                        <img src="img_cevallos.jpg" alt="Retrato de Pedro Fermín Cevallos">
+                        <figcaption>Pulsa: Leyendas del Chimborazo</figcaption>
+                    </figure>
+                </div>
+                <hr>
+
+                <div class="caja-autor">
+                    <p class="nombre-autor">Dolores Sucre (1837–1917)</p>
+                    <p class="obra-autor">Pionera en la narrativa femenina.</p>
+                    <p class="info-adicional">Escribió cuentos y relatos de carácter moral e histórico, aportando una perspectiva femenina poco común.</p>
+                    <figure class="imagen-interactiva" 
+                            data-info="Dolores Sucre es una de las primeras mujeres narradoras. Sus relatos se enfocaban en temas morales e históricos, dando una visión femenina a la literatura del S. XIX."
+                            data-titulo="Dolores Sucre: Visión Femenina">
+                        <img src="img_sucre.jpg" alt="Retrato de Dolores Sucre">
+                        <figcaption>Pulsa: Su Aporte Narrativo</figcaption>
+                    </figure>
+                </div>
+
+                <p class="numero-pagina">Página 5</p>
+            </div>
+        </div>
+
+        <div class="pagina derecha">
+            <div class="interior-pagina">
+                <h3 class="capitulo-titulo" id="estructura"> Estructura Narrativa Clásica</h3>
+                <p>La narrativa ecuatoriana de este periodo sigue una estructura generalmente clásica, influenciada por el Romanticismo y el Costumbrismo. Sus etapas principales son:</p>
+                <ol class="lista-estructural">
+                    <li><strong>Planteamiento:</strong> Presentación del ambiente (paisajes naturales) y personajes idealizados. Contextualización histórica o moral.</li>
+                    <li><strong>Desarrollo:</strong> Se desarrolla el conflicto principal (amor imposible, choques culturales, injusticias sociales).</li>
+                    <li><strong>Clímax:</strong> Momento de mayor tensión, con revelaciones trascendentales o eventos trágicos.</li>
+                    <li><strong>Desenlace:</strong> Finales trágicos o moralizantes (Romanticismo) o críticos y reflexivos (Realismo).</li>
+                </ol>
+
+                <figure class="imagen-interactiva" 
+                        data-info="El Desenlace de la novela romántica estaba determinado por un destino trágico, un reflejo de la dificultad de la sociedad para superar las barreras de clase y cultura. Los finales realistas eran más críticos."
+                        data-titulo="El Desenlace Trágico vs. Crítico">
+                    <img src="img_estructura_dramatica.jpg" alt="Ilustración de una figura trágica o dramática">
+                    <figcaption>Pulsa para ver el enfoque del Desenlace Romántico.</figcaption>
+                </figure>
+                
+                <p class="numero-pagina">Página 6</p>
+            </div>
+        </div>
+
+        <div class="pagina izquierda">
+            <div class="interior-pagina">
+                <h3 class="capitulo-titulo" id="obras_parte1"> Obras Clave: Novelas Fundamentales</h3>
+                
+                <div class="obras-flex-container">
+                    <figure class="imagen-interactiva" 
+                            data-info="La Emancipada (1863) de Miguel Riofrío. Considerada la primera novela ecuatoriana. Tema: libertad femenina y presión social. Fragmento: 'El cortejo del convento quedó hablando contra los malos libros, contra la educación del día, contra el religioso fundador de las escuelas lancasterianas y concluyó por declarar que el pueblo estaba escomulgado, por no haber sacado la lengua a esa muchacha que se había atrevido a amenazar con pistolas al buen pastor y al juez de la parroquia.'"
+                            data-titulo="La Emancipada (1863) - Miguel Riofrío">
+                        <img src="img_emancipada.jpg" alt="Portada de La Emancipada">
+                        <figcaption>Pulsa: La Emancipada</figcaption>
+                    </figure>
+
+                    <figure class="imagen-interactiva" 
+                            data-info="Ojeada Histórico-Crítica sobre la Novela Ecuatoriana (1868) de J.L. Mera. No es novela, sino una reflexión clave sobre la narrativa nacional. Fragmento: 'Las letras nacionales crecen al mismo paso que la patria se construye.'"
+                            data-titulo="Ojeada Histórico-Crítica sobre la Novela Ecuatoriana (1868) - J.L. Mera">
+                        <img src="img_ojeada.jpg" alt="Portada de Ojeada Histórico-Crítica">
+                        <figcaption>Pulsa: Ojeada Histórico-Crítica</figcaption>
+                    </figure>
+                    
+                    <figure class="imagen-interactiva" 
+                            data-info="Las Catilinarias (1880-1882) de Juan Montalvo. Es un conjunto de ensayos políticos y sátiras publicado por entregas, clave en la prosa liberal. Fragmento: 'Yo no escribo para mi siglo, escribo para la posteridad.'"
+                            data-titulo="Las Catilinarias (1880) - Juan Montalvo">
+                        <img src="img_catilinarias.jpg" alt="Portada de Las Catilinarias">
+                        <figcaption>Pulsa: Las Catilinarias</figcaption>
+                    </figure>
+                    <figure class="imagen-interactiva" 
+                            data-info="La Virgen del Sol (1861) de Juan León Mera. Novela histórica y leyenda romántica con fondo incaico. Fragmento: 'El sol, nuestro padre, ya no brilla como antes sobre los restos de nuestro imperio.'"
+                            data-titulo="La Virgen del Sol (1861) - Juan León Mera">
+                        <img src="img_virgen_sol.jpg" alt="Portada de La Virgen del Sol">
+                        <figcaption>Pulsa: La Virgen del Sol</figcaption>
+                    </figure>
+                    <figure class="imagen-interactiva" 
+                            data-info="Cumandá o Un drama entre salvajes (1879) de Juan León Mera. Es la novela clave del Romanticismo ecuatoriano. Fragmento: 'Cumandá, flor silvestre de la selva, era un rayo de luz en medio de la espesura, y un grito mudo de la naturaleza salvaje.'"
+                            data-titulo="Cumandá (1879) - Juan León Mera">
+                        <img src="img_cumanda.jpg" alt="Ilustración de escena tradicional">
+                        <figcaption>Pulsa: Cumandá</figcaption>
+                    </figure>
+                </div>
+                
+                <p class="numero-pagina">Página 7</p>
+            </div>
+        </div>
+
+        <footer class="pagina contraportada-libro">
+            <div class="interior-pagina">
+                <p>La narrativa del siglo XIX sentó las bases para el estudio y la crítica de la realidad ecuatoriana, transitando desde el idealismo romántico hasta la denuncia del realismo social.</p>
+                <p>Fin del recorrido literario.</p>
+                <p>&copy; 2025 - Proyecto Narrativa Ecuatoriana S. XIX</p>
+                <button id="cerrarLibroBtn" class="boton-cerrar" onclick="cerrarLibro()">CERRAR LIBRO </button>
+            </div>
+        </footer>
+    </div> <div id="infoModal" class="modal-info">
+        <div class="modal-content">
+            <span class="cerrar-modal" onclick="cerrarInfoModal()">&times;</span>
+            <h4 id="modalTitulo"></h4>
+            <div id="modalFondoImagen" class="fondo-modal-img"></div>
+            <p id="modalTexto"></p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
